@@ -252,6 +252,7 @@ export const TimesTablesPage: React.FC = () => {
                   {theme === 'dino' && '🦕'}
                   {theme === 'jungle' && '🌴'}
                   {theme === 'bunny' && '🐰'}
+                  {theme === 'ocean' && '🌊'}
                 </span>
               </div>
               <div className={styles.titleText}>
@@ -292,6 +293,7 @@ export const TimesTablesPage: React.FC = () => {
               <option value="dino">🦕 Dino</option>
               <option value="jungle">🌴 Jungle</option>
               <option value="bunny">🐰 Bunny</option>
+              <option value="ocean">🌊 Ocean</option>
             </select>
           </div>
         </header>
