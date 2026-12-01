@@ -360,3 +360,23 @@ body {
   50% { transform: translate(40px, -50px) scale(1.1); }
   100% { transform: translate(-30px, 40px) scale(0.95); }
 }
+
+[data-theme='ocean'] {
+  --bg-main: #082f49;
+  --bg-gradient: linear-gradient(135deg, #0e7490, #082f49);
+  --glass-bg: rgba(8, 47, 73, 0.9);
+  --glass-border: rgba(103, 232, 249, 0.35);
+  --glass-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  --kid-border: rgba(103, 232, 249, 0.4);
+  --kid-card-subtle: rgba(14, 116, 144, 0.4);
+  --kid-display-bg: rgba(8, 47, 73, 0.8);
+  --kid-badge-bg: #0891b2;
+  --text-primary: #ecfeff;
+  --text-secondary: #a5f3fc;
+  --text-muted: #67e8f9;
+  --text-accent: #22d3ee;
+  --btn-num-bg: #164e63;
+  --btn-num-shadow: #083344;
+  --btn-num-text: #fff;
+  /* Also set the --btn-*-bg and --btn-*-shadow variables. */
+}

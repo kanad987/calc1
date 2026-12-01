@@ -15,7 +15,7 @@ import { Confetti } from './Confetti';
 import { evaluateMathExpression, formatNumber } from '@/utils/mathEngine';
 import { audioFeedback } from '@/utils/audioFeedback';
 
-export type KidTheme = 'rainbow' | 'space' | 'candy' | 'dino' | 'jungle' | 'bunny';
+export type KidTheme = 'rainbow' | 'space' | 'candy' | 'dino' | 'jungle' | 'bunny' | 'ocean';
 
 export const Calculator: React.FC = () => {
   const [expression, setExpression] = useState<string>('');
@@ -355,6 +355,7 @@ export const Calculator: React.FC = () => {
                 {theme === 'dino' && '🦕'}
                 {theme === 'jungle' && '🌴'}
                 {theme === 'bunny' && '🐰'}
+                {theme === 'ocean' && '🌊'}
               </span>
             </div>
             <div className={styles.brandText}>
@@ -416,6 +417,7 @@ export const Calculator: React.FC = () => {
               <option value="dino">🦕 Dino</option>
               <option value="jungle">🌴 Jungle</option>
               <option value="bunny">🐰 Bunny</option>
+              <option value="ocean">🌊 Ocean</option>
             </select>
           </div>
         </header>
